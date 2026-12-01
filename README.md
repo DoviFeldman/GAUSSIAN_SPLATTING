@@ -19,6 +19,22 @@ Open **https://dovifeldman.github.io/GAUSSIAN_SPLATTING/**
 (it downloads the 40 MB scene, so give it a few seconds). Drag to orbit, right-drag or two fingers to pan, scroll or pinch to zoom.
 also another one the house splat: **https://dovifeldman.github.io/House-Gaussian-Splat/**
 
+**More splats** (open in the same viewer; each downloads 5–65 MB):
+- [Pirate ship v2 (quick 7k-step version)](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/pirate_ship_v2.splat&path=../../splats/pirate_ship_v2.json) (19 MB)
+- [Space heater](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/space_heater.splat&path=../../splats/space_heater.json) (16 MB)
+- [Snow globe display](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/snow_globe.splat&path=../../splats/snow_globe.json) (13 MB)
+- [Horse statue](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/horse_statue.splat&path=../../splats/horse_statue.json) (31 MB)
+- [Plush toys on a bench](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/plush_toys_bench.splat&path=../../splats/plush_toys_bench.json) (65 MB)
+- [Produce aisle](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/produce_aisle.splat&path=../../splats/produce_aisle.json) (63 MB)
+- [Gingerbread men](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/gingerbread_men.splat&path=../../splats/gingerbread_men.json) (12 MB)
+- [Soup can](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/soup_can.splat&path=../../splats/soup_can.json) (27 MB)
+- [Maple syrup](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/maple_syrup.splat&path=../../splats/maple_syrup.json) (10 MB)
+- [Succulent plant](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/succulent.splat&path=../../splats/succulent.json) (7 MB)
+- [Pizza and Elmo](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/pizza_and_elmo.splat&path=../../splats/pizza_and_elmo.json) (5 MB)
+- [Pizza](https://dovifeldman.github.io/GAUSSIAN_SPLATTING/tools/viewer/?scene=../../splats/pizza.splat&path=../../splats/pizza.json) (5 MB)
+
+The files themselves are in [`splats/`](splats/).
+
 **Option B: on your own computer** (any Mac, Windows or Linux machine with a modern browser)
 1. Download this repo: the green **Code** button → **Download ZIP**, then unzip it.
 2. Open a terminal in the unzipped folder and run:
